@@ -1,0 +1,12 @@
+node_modules/
+dist/
+release/
+out/
+.vite/
+*.log
+.env
+.env.local
+!.env.example
+.DS_Store
+*.tsbuildinfo
+src-tauri/target/
